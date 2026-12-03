@@ -1,0 +1,54 @@
+name: Receive signed release
+on:
+  push:
+    branches: ['handoff/**']
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    if: >-
+      github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' &&
+      github.repository == 'yhzion/sogon-releases' && github.repository_id == '1482218194' &&
+      github.actor_id == '15242292'
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Check receiver configuration and existing channel pairs (read only)
+        env:
+          SPARKLE_PUBLIC_ED_KEY: ${{ vars.SPARKLE_PUBLIC_ED_KEY }}
+          SOGON_ANDROID_CERT_SHA256: ${{ vars.SOGON_ANDROID_CERT_SHA256 }}
+        run: python3 -IB automation/receive.py --check
+
+  publish:
+    if: >-
+      github.event_name == 'push' && github.event.created && !github.event.deleted &&
+      !github.event.forced && github.ref_type == 'branch' && startsWith(github.ref, 'refs/heads/handoff/v') &&
+      github.event.after == github.sha && github.repository == 'yhzion/sogon-releases' &&
+      github.repository_id == '1482218194' && !github.event.repository.private &&
+      github.event.repository.default_branch == 'main' && github.actor_id == '15242292'
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    concurrency:
+      group: public-release-writer
+      cancel-in-progress: false
+    steps:
+      # Only trusted main is ever checked out. Payload blobs are read as data, not imported.
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: refs/heads/main
+          persist-credentials: true
+      - name: Verify handoff, publish assets, then advance feeds
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SPARKLE_PUBLIC_ED_KEY: ${{ vars.SPARKLE_PUBLIC_ED_KEY }}
+          SOGON_ANDROID_CERT_SHA256: ${{ vars.SOGON_ANDROID_CERT_SHA256 }}
+        run: python3 -IB automation/receive.py --receive
