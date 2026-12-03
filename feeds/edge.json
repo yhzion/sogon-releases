@@ -1,13 +1,13 @@
 {
-  "tag": "v1.1.0",
-  "build": 2,
-  "notes": "설정에서 업데이트 채널과 변경 사항을 확인하고 새 APK를 다운로드·설치할 수 있습니다.",
+  "tag": "v1.1.1",
+  "build": 3,
+  "notes": "### Changed\n- Android와 macOS 정식 업데이트를 같은 버전으로 함께 배포합니다.\n- macOS 앱의 코드 서명 인증서를 변경했습니다. 업데이트 파일을 확인하는 Sparkle 서명 키는 그대로 유지합니다.",
   "android": {
-    "file": "sogon-v1.1.0-arm64-v8a.apk",
-    "sha256": "bb6121c6df9baffa91076fa57afe5f9502d741a74fe3dde9f7f23efddc00c378"
+    "file": "sogon-v1.1.1-arm64-v8a.apk",
+    "sha256": "36a490c37d296f15dcbc05ef713a02fd1cee1411d2dd11497af08bd60956f754"
   },
   "macos": {
-    "file": "sogon-v1.1.0-macos-arm64.zip",
-    "sha256": "f007603a46f68519cb84442dca64ecb4fa11b385b211dc929919e7d6bba6d1ed"
+    "file": "sogon-v1.1.1-macos-arm64.zip",
+    "sha256": "b21c544482b4b15f0c674655b63c5e9df9c289176872cba57e1f18f5d47ec6cd"
   }
 }
