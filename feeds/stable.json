@@ -5,5 +5,9 @@
   "android": {
     "file": "sogon-v1.1.0-arm64-v8a.apk",
     "sha256": "bb6121c6df9baffa91076fa57afe5f9502d741a74fe3dde9f7f23efddc00c378"
+  },
+  "macos": {
+    "file": "sogon-v1.1.0-macos-arm64.zip",
+    "sha256": "f007603a46f68519cb84442dca64ecb4fa11b385b211dc929919e7d6bba6d1ed"
   }
 }
