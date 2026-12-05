@@ -1,4 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>소곤 업데이트</title><item><title>v1.1.1</title><sparkle:version>3</sparkle:version><sparkle:shortVersionString>1.1.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><description>&lt;pre&gt;### Changed
-- Android와 macOS 정식 업데이트를 같은 버전으로 함께 배포합니다.
-- macOS 앱의 코드 서명 인증서를 변경했습니다. 업데이트 파일을 확인하는 Sparkle 서명 키는 그대로 유지합니다.&lt;/pre&gt;</description><enclosure url="https://github.com/yhzion/sogon-releases/releases/download/v1.1.1/sogon-v1.1.1-macos-arm64.zip" length="6738213" type="application/octet-stream" sparkle:edSignature="ds4NejW53v+n80blSxeuHtwou3vpll9v6ETtdYKFeLSEdy1bxURp0Zd/LLVJRx0dhYCqGF6D7Q2k2v8E6jy0Cw==" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>소곤 업데이트</title><item><title>v1.2.1</title><sparkle:version>5</sparkle:version><sparkle:shortVersionString>1.2.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><description>&lt;pre&gt;### Added
+- Android 모델 화면에서 인식 언어(한국어, 자동, 영어)와 로컬 Whisper 모델 전환을 지원합니다.
+- Android에서 OpenAI 호환 원격 음성 전사 서버를 선택해 사용할 수 있습니다.
+### Changed
+- 기본 Whisper 모델을 Android는 large-v3-turbo-q8_0, macOS는 large-v3-turbo-q5_0으로 상향했습니다.
+- Whisper 기본 언어를 한국어로 고정하고 VAD 임계값과 빔 탐색(beam_size 2) 및 청크 문맥 이어쓰기를 적용했습니다.
+- 자동 교정 검증 한도를 완화하고 기본 교정 대기 시간을 6초로 늘려 오인식 복원 성공률을 높였습니다.
+### Fixed
+- macOS 정식 서명 패키징과 네이티브 라이브러리 빌드 안정성을 개선했습니다.&lt;/pre&gt;</description><enclosure url="https://github.com/yhzion/sogon-releases/releases/download/v1.2.1/sogon-v1.2.1-macos-arm64.zip" length="6634754" type="application/octet-stream" sparkle:edSignature="67oIy8IuAptvvKXl0dAcamKIzGg4v25RV/vpTLw7C6z7RiLfuJJCU1mS5sM0/rRGH2XcebbO7Qye2bQthuhBDw==" /></item></channel></rss>
