@@ -1,6 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>소곤 업데이트</title><item><title>v1.2.2</title><sparkle:version>6</sparkle:version><sparkle:shortVersionString>1.2.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><description>&lt;pre&gt;### Fixed
-- Android에서 받아쓰기 버튼을 눌러도 반응하지 않던 문제를 고쳤습니다. large-v3-turbo 모델을 Hexagon NPU에서 전사하면 앱이 중단됐고, 두 번 연속 중단되면 접근성 서비스가 다시 연결되지 않았습니다.
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>소곤 업데이트</title><item><title>v1.3.0</title><sparkle:version>7</sparkle:version><sparkle:shortVersionString>1.3.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><description>&lt;pre&gt;### Added
+- Android에서 긴 받아쓰기를 AI 에이전트에 전달할 요청문으로 정돈합니다. 반복을 합치고 분명한 정정을 반영하며, 서로 다른 요청은 목록으로 구분합니다. 뜻을 보존했는지 확인할 수 없으면 원문을 씁니다.
+- Android에서 앱 전용 Tailscale 노드로 로그인해 워크스테이션에 연결할 수 있습니다.
+- 워크스테이션에서 한국어와 영어 음성을 전사하는 OpenAI 호환 서버를 제공합니다.
 ### Changed
-- Android 기본 Whisper 모델을 small-f16으로 되돌렸습니다. 기본 모델을 바꾸지 않은 사용자는 자동으로 small-f16을 씁니다.
-- Android에서 large-v3-turbo 모델은 NPU 대신 Adreno GPU(OpenCL)에서 실행합니다. 전사 품질은 높지만 한 번에 5초 이상 걸립니다.&lt;/pre&gt;</description><enclosure url="https://github.com/yhzion/sogon-releases/releases/download/v1.2.2/sogon-v1.2.2-macos-arm64.zip" length="6759996" type="application/octet-stream" sparkle:edSignature="VP0kQBADwLtVtOYuG0H9JbWlr2L3N9ESKT0ogiyU1xeMxLKu8EZG1c1G+mJmI3/itAlSd1BZhGFwW9aXthfvAw==" /></item></channel></rss>
+- Android 새 설치에서는 전사에 워크스테이션의 TeamUNIVA를, 교정에 OpenCodeX의 Qwen4를 사용합니다. 교정 키는 교정 화면에 한 번 입력하세요. 업데이트는 기존 경로를 유지합니다. 전환하려면 모델 화면에서 워크스테이션 설정을 선택하세요.
+### Removed
+- Android 교정 메뉴에서 앱별 문체 설정을 제거했습니다. 정식 빌드의 마이크 메뉴에는 디버깅용 자체 서버 설정 구획이 나타나지 않습니다.&lt;/pre&gt;</description><enclosure url="https://github.com/yhzion/sogon-releases/releases/download/v1.3.0/sogon-v1.3.0-macos-arm64.zip" length="6764222" type="application/octet-stream" sparkle:edSignature="tBWoPz6byOjFf8B0pRumzDNbg7n9/yCYuh15oNg1eWeTmrRY16MDbpV39rVJbQ6ue3yg7dTVWu7Tj35qtZvICA==" /></item></channel></rss>
