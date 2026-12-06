@@ -1,7 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>소곤 업데이트</title><item><title>v1.6.1</title><sparkle:version>12</sparkle:version><sparkle:shortVersionString>1.6.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><description>&lt;pre&gt;### Fixed
-- Android 설정 화면의 여백과 간격을 고르게 맞췄습니다. 요약이 두 줄인 행에서 글자가 행 테두리에 붙지 않고, 한글 문장이 낱말 중간에서 줄을 바꾸지 않습니다. 업데이트·진단·동기화·네트워크·전사 기록·화면 문맥 화면의 구역 간격과 버튼 여백을 같게 했고, 홈 목록에서 다른 행과 겹치던 아이콘 다섯 개를 바꿨습니다.
-- Android 시트·대화상자·메뉴 뒤로 화면 글자가 비쳐 보이던 문제를 고쳤습니다. 밝은 테마에서 시트 그림자가 띠처럼 끊기고 대화상자 뒤가 지나치게 어둡던 것도 바로잡았습니다.
-- Android 받아쓰기 키를 `키 123` 같은 키 코드 대신 `End`처럼 키 이름으로 보여 줍니다.
-- 넓은 화면의 Android 발음 사전에서 선택 표시가 색인 막대 밑으로 들어가거나, 메뉴가 창 밖으로 넘어가거나, 키보드가 왼쪽 메뉴를 가리던 문제를 고쳤습니다.
-- Android 받아쓰기 표시창을 화면의 보이는 아래 끝에서 24dp 위에 둡니다. 이전에는 내비게이션 막대에 거의 붙어 있었습니다.&lt;/pre&gt;</description><enclosure url="https://github.com/yhzion/sogon-releases/releases/download/v1.6.1/sogon-v1.6.1-macos-arm64.zip" length="6786540" type="application/octet-stream" sparkle:edSignature="+he2x4Zow6qG3v6T97/8AodFr7Q9Kh1Nfhx4Fj7C+ESb6w78M2Mlv9xAaTQQ5QJHztwQkqoW5sTmPZ1B5EDcCw==" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>소곤 업데이트</title><item><title>v1.7.0</title><sparkle:version>13</sparkle:version><sparkle:shortVersionString>1.7.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><description>&lt;pre&gt;### Changed
+- Android·macOS 화면 용어를 하나로 맞췄습니다. 기능은 ‘받아쓰기’, 음성을 글자로 바꾸는 단계는 ‘전사’, 모델로 고치는 단계는 ‘교정’, 발음과 표기를 모은 곳은 ‘발음 사전’과 그 ‘항목’으로 부릅니다. 진행 상태는 ‘듣는 중 → 전사 중 → 교정 중 → 입력됨’으로 표시하고, 전사 기록의 결과는 ‘최종 문장’으로 부릅니다.
+- Android 홈의 ‘전사 기록’ 행이 안내문 대신 ‘기록 중 · 32건’이나 ‘꺼짐’처럼 지금 상태를 보여 줍니다. 중간 폭 홈은 두 열 높이를 고르게 나누고 마지막 묶음에 ‘앱’ 이름표를 붙였습니다.
+- Android 모델·교정 화면에서 ‘서버’ 구역 이름표를 없애고 주소 입력란 이름을 ‘서버 주소’로 바꿨습니다.
+- 받아쓰기 표시창의 아이콘을 같은 선 굵기와 크기로 다시 그렸습니다. 교정이 빠진 결과(교정 실패, 시간 초과, 교정 모델 준비 안 됨)는 체크 대신 경고 아이콘으로 알립니다. 결과는 늘 ‘입력됨’ 뒤에 붙고, 교정이 계속 실패하거나 늦을 때만 둘째 줄에 ‘교정 설정에서 …’ 안내를 붙입니다.
+### Fixed
+- Android 세그먼트, 아래 탭, 넓은 화면의 왼쪽 메뉴, 발음 사전 색인에서 선택한 칸이 잘 보이지 않던 문제를 고쳤습니다. 선택한 칸에 테두리를 그리고, 선택하지 않은 탭과 메뉴 항목은 한 단계 옅게 표시합니다.
+- Android 입력란이 비어 있을 때 바탕과 거의 구별되지 않던 문제를 테두리로 고쳤습니다.
+- 받아쓰기 표시창의 흐린 기호(교정 중 점, 듣는 중 커서, 동작 줄이기의 소리 막대)가 밝은 화면에서 거의 보이지 않던 문제를 고쳤습니다. 글자를 크게 써도 ‘입력됨’은 잘리지 않습니다.
+- Android 전사 기록 목록의 상태 표시가 시간 글자 폭에 따라 행마다 다른 위치에서 시작하던 문제를 고쳤습니다.&lt;/pre&gt;</description><enclosure url="https://github.com/yhzion/sogon-releases/releases/download/v1.7.0/sogon-v1.7.0-macos-arm64.zip" length="6792703" type="application/octet-stream" sparkle:edSignature="1G2rN5h6HRXRusI7hi0o5GJ+K8C960i5BlBFQIUqsi/eyWE56CzxDScNhClqFLZrnQtbg+Ez6b1nO0kiMo1JAA==" /></item></channel></rss>
