@@ -1,11 +1,4 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>소곤 업데이트</title><item><title>v1.7.0</title><sparkle:version>13</sparkle:version><sparkle:shortVersionString>1.7.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><description>&lt;pre&gt;### Changed
-- Android·macOS 화면 용어를 하나로 맞췄습니다. 기능은 ‘받아쓰기’, 음성을 글자로 바꾸는 단계는 ‘전사’, 모델로 고치는 단계는 ‘교정’, 발음과 표기를 모은 곳은 ‘발음 사전’과 그 ‘항목’으로 부릅니다. 진행 상태는 ‘듣는 중 → 전사 중 → 교정 중 → 입력됨’으로 표시하고, 전사 기록의 결과는 ‘최종 문장’으로 부릅니다.
-- Android 홈의 ‘전사 기록’ 행이 안내문 대신 ‘기록 중 · 32건’이나 ‘꺼짐’처럼 지금 상태를 보여 줍니다. 중간 폭 홈은 두 열 높이를 고르게 나누고 마지막 묶음에 ‘앱’ 이름표를 붙였습니다.
-- Android 모델·교정 화면에서 ‘서버’ 구역 이름표를 없애고 주소 입력란 이름을 ‘서버 주소’로 바꿨습니다.
-- 받아쓰기 표시창의 아이콘을 같은 선 굵기와 크기로 다시 그렸습니다. 교정이 빠진 결과(교정 실패, 시간 초과, 교정 모델 준비 안 됨)는 체크 대신 경고 아이콘으로 알립니다. 결과는 늘 ‘입력됨’ 뒤에 붙고, 교정이 계속 실패하거나 늦을 때만 둘째 줄에 ‘교정 설정에서 …’ 안내를 붙입니다.
-### Fixed
-- Android 세그먼트, 아래 탭, 넓은 화면의 왼쪽 메뉴, 발음 사전 색인에서 선택한 칸이 잘 보이지 않던 문제를 고쳤습니다. 선택한 칸에 테두리를 그리고, 선택하지 않은 탭과 메뉴 항목은 한 단계 옅게 표시합니다.
-- Android 입력란이 비어 있을 때 바탕과 거의 구별되지 않던 문제를 테두리로 고쳤습니다.
-- 받아쓰기 표시창의 흐린 기호(교정 중 점, 듣는 중 커서, 동작 줄이기의 소리 막대)가 밝은 화면에서 거의 보이지 않던 문제를 고쳤습니다. 글자를 크게 써도 ‘입력됨’은 잘리지 않습니다.
-- Android 전사 기록 목록의 상태 표시가 시간 글자 폭에 따라 행마다 다른 위치에서 시작하던 문제를 고쳤습니다.&lt;/pre&gt;</description><enclosure url="https://github.com/yhzion/sogon-releases/releases/download/v1.7.0/sogon-v1.7.0-macos-arm64.zip" length="6792703" type="application/octet-stream" sparkle:edSignature="1G2rN5h6HRXRusI7hi0o5GJ+K8C960i5BlBFQIUqsi/eyWE56CzxDScNhClqFLZrnQtbg+Ez6b1nO0kiMo1JAA==" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>소곤 업데이트</title><item><title>v1.7.1</title><sparkle:version>14</sparkle:version><sparkle:shortVersionString>1.7.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><description>&lt;pre&gt;### Fixed
+- Android에서 전사 모델을 기기에서 실행으로 두고 Small Q8_0을 고르면 앱이 죽던 문제를 고쳤습니다. Q8_0은 Hexagon NPU 대신 CPU로 전사하고, NPU가 글자를 내지 않으면 같은 음성을 CPU로 다시 전사합니다.
+- Android 기기 교정 모델이 준비 과정에서 앱을 죽이면, 다음 실행에서 자동으로 같은 시도를 반복하지 않고 ‘다시 불러오기’를 기다립니다. 받아쓰기 표시창이 사라진 채 남지 않습니다.&lt;/pre&gt;</description><enclosure url="https://github.com/yhzion/sogon-releases/releases/download/v1.7.1/sogon-v1.7.1-macos-arm64.zip" length="6792693" type="application/octet-stream" sparkle:edSignature="KsIEkiOGjXLZxjQ2R23JUKEAc0OX399ax237AW5TViPnX7LgqIl4+XVIam5wYfOkuWmEQJPwyOqzVi9OnK8aDw==" /></item></channel></rss>
