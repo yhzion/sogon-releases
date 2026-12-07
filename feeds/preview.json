@@ -1,13 +1,13 @@
 {
-  "tag": "v1.7.1",
-  "build": 14,
-  "notes": "### Fixed\n- Android에서 전사 모델을 기기에서 실행으로 두고 Small Q8_0을 고르면 앱이 죽던 문제를 고쳤습니다. Q8_0은 Hexagon NPU 대신 CPU로 전사하고, NPU가 글자를 내지 않으면 같은 음성을 CPU로 다시 전사합니다.\n- Android 기기 교정 모델이 준비 과정에서 앱을 죽이면, 다음 실행에서 자동으로 같은 시도를 반복하지 않고 ‘다시 불러오기’를 기다립니다. 받아쓰기 표시창이 사라진 채 남지 않습니다.",
+  "tag": "v1.7.2",
+  "build": 15,
+  "notes": "### Added\n- Android 교정 엔진이 다음 교정 모델인 Raon-1-nano를 기기 NPU(Hexagon)에서 실행할 수 있도록 llama.cpp를 확장했습니다. 모델 선택 목록 노출은 후속 릴리즈입니다.\n### Fixed\n- Android 교정 모델을 기기에서 실행할 때 NPU 백엔드가 등록되지 않아 CPU로 내려가던 문제를 고쳤습니다. 교정 모델을 처음 불러올 때 백엔드를 초기화해 HTP를 항상 찾습니다.",
   "android": {
-    "file": "sogon-v1.7.1-arm64-v8a.apk",
-    "sha256": "90283b828212d96fa36a018ea67beb9d02df040b8db3f24c91fb851e1b655632"
+    "file": "sogon-v1.7.2-arm64-v8a.apk",
+    "sha256": "7fc90e20a268e8244518aa1732b8d078cc9396e6b20c2827c982710a22a53fcd"
   },
   "macos": {
-    "file": "sogon-v1.7.1-macos-arm64.zip",
-    "sha256": "df2c75d71b650a91c938d36f799913e8ddf6940ff1013a5dc5e66e32bb95f145"
+    "file": "sogon-v1.7.2-macos-arm64.zip",
+    "sha256": "7dfaedd383d9489b25c1039f398ec87c4b42780717eeab4fcfbb4358afae2033"
   }
 }
